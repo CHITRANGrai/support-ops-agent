@@ -12,14 +12,19 @@ from pathlib import Path
 
 from langchain_core.prompts import PromptTemplate
 
+from agent.hosted import complete
+
 ROOT = Path(__file__).resolve().parents[1]
 RULES = json.loads((ROOT / "data" / "rules.json").read_text(encoding="utf-8"))
 TICKETS = json.loads((ROOT / "data" / "tickets.json").read_text(encoding="utf-8"))
 
 DRAFT = PromptTemplate.from_template(
-    "Thanks for writing in. This is a {intent} request.\n"
-    "A similar case is {ticket_id}: {resolution}\n"
-    "Next step: {next_step}"
+    "Write the customer's reply in three lines.\n"
+    "Line 1 must be exactly: Thanks for writing in. This is a {intent} request.\n"
+    "Line 2 must be exactly: A similar case is {ticket_id}: {resolution}\n"
+    "Line 3 must be exactly: Next step: {next_step}\n"
+    "Do not add a refund, a password, or any fix that is not in line 2.\n"
+    "Customer message: {customer}"
 )
 
 HANDOFF = (
@@ -55,6 +60,8 @@ def retrieve(text: str, intent: str) -> dict | None:
     for ticket in TICKETS:
         if ticket["intent"] != intent or not ticket["resolution"]:
             continue
+        if ticket["text"].strip().lower() == text.strip().lower():
+            continue
         overlap = len(query & _words(ticket["text"]))
         if overlap > best_score:
             best = ticket
@@ -64,13 +71,15 @@ def retrieve(text: str, intent: str) -> dict | None:
     return {"id": best["id"], "text": best["text"], "resolution": best["resolution"], "overlap": best_score}
 
 
-def draft(intent: str, similar: dict) -> str:
-    return DRAFT.format(
+def draft(intent: str, similar: dict, customer: str) -> tuple[str, str]:
+    instruction = DRAFT.format(
         intent=intent.replace("_", " "),
         ticket_id=similar["id"],
         resolution=similar["resolution"],
         next_step=RULES["next_step"][intent],
+        customer=customer,
     )
+    return complete(instruction)
 
 
 def check(draft_text: str, similar: dict) -> dict:

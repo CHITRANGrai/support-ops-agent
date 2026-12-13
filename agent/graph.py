@@ -20,6 +20,7 @@ class AgentState(TypedDict):
     handoff: bool
     similar: dict | None
     draft: str
+    model: str
     checks: dict
     passed: bool
 
@@ -40,8 +41,9 @@ def retrieve_node(state: AgentState) -> dict:
 def draft_node(state: AgentState) -> dict:
     similar = state["similar"]
     if similar is None:
-        return {"draft": HANDOFF, "handoff": True}
-    return {"draft": draft(state["intent"], similar)}
+        return {"draft": HANDOFF, "model": "", "handoff": True}
+    text, model = draft(state["intent"], similar, state["ticket"])
+    return {"draft": text, "model": model}
 
 
 def check_node(state: AgentState) -> dict:
@@ -52,7 +54,7 @@ def check_node(state: AgentState) -> dict:
 
 
 def handoff_node(state: AgentState) -> dict:
-    return {"draft": HANDOFF, "similar": None, "checks": {}, "passed": False, "handoff": True}
+    return {"draft": HANDOFF, "model": "", "similar": None, "checks": {}, "passed": False, "handoff": True}
 
 
 def build_graph():
