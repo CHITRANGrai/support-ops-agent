@@ -17,6 +17,10 @@ body {
   font-family: Outfit, "Segoe UI", sans-serif;
 }
 button, textarea, select { font: inherit; color: inherit; }
+button:focus-visible, .slice:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
 .top {
   display: flex;
   justify-content: space-between;
@@ -26,7 +30,7 @@ button, textarea, select { font: inherit; color: inherit; }
   border-bottom: 1px solid var(--line);
 }
 .top strong { font-family: Fraunces, Georgia, serif; font-size: 30px; font-weight: 560; }
-.top span { color: var(--muted); }
+.top span { color: var(--muted); max-width: 420px; text-align: right; }
 .layout {
   display: grid;
   grid-template-columns: minmax(280px, 0.9fr) 1.2fr;
@@ -35,6 +39,7 @@ button, textarea, select { font: inherit; color: inherit; }
   margin: 0 auto;
   padding: 22px 20px 56px;
 }
+.span { grid-column: 1 / -1; }
 .card {
   background: var(--card);
   border: 1px solid var(--line);
@@ -44,16 +49,82 @@ button, textarea, select { font: inherit; color: inherit; }
 h1, h2 { font-family: Fraunces, Georgia, serif; font-weight: 560; }
 h1 { margin: 0 0 8px; font-size: 26px; }
 h2 { margin: 0 0 10px; font-size: 18px; }
-.lead, .muted { color: var(--muted); line-height: 1.45; }
-.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
-.filters button, .run {
+h3 {
+  margin: 0 0 8px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+.lead, .muted, .tip { color: var(--muted); line-height: 1.45; }
+.tip { margin: 0 0 12px; min-height: 2.8em; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 16px; }
+.stats button, .stat {
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 14px;
+  padding: 12px;
+  text-align: left;
+}
+.stats button { cursor: pointer; }
+.stats button b, .stat b {
+  display: block;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 30px;
+  font-weight: 560;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.stats button span, .stat span { color: var(--muted); font-size: 13px; }
+.stats button.on { border-color: var(--accent); background: #fff4ec; box-shadow: inset 0 0 0 1px var(--accent); }
+.charts { display: grid; grid-template-columns: 180px 1.15fr 0.95fr; gap: 18px; align-items: start; }
+.donut { width: 100%; height: auto; display: block; }
+.donut .slice { cursor: pointer; transition: stroke-width 160ms ease, stroke-dasharray 360ms ease, opacity 160ms ease; }
+.donut-num { font-family: Fraunces, Georgia, serif; font-size: 26px; fill: var(--ink); }
+.donut-cap { font-size: 11px; fill: var(--muted); font-family: Outfit, "Segoe UI", sans-serif; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 8px; color: var(--muted); font-size: 13px; }
+.legend i, .dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 99px;
+  display: inline-block;
+  margin-right: 6px;
+  background: #0d6b3a;
+}
+.dot { margin-right: 0; }
+.dot.stop { background: #9d1c1c; }
+.stack { display: grid; gap: 2px; }
+.stack button {
+  display: grid;
+  grid-template-columns: 68px 1fr 18px;
+  gap: 8px;
+  align-items: center;
+  border: 0;
+  background: transparent;
+  border-radius: 8px;
+  padding: 4px;
+  cursor: pointer;
+  text-align: left;
+}
+.stack button.on, .stack button:hover { background: #fff4ec; }
+.stack-track { display: flex; height: 12px; background: #f0e6da; border-radius: 99px; overflow: hidden; }
+.stack-track span { display: block; height: 100%; transition: width 360ms ease; }
+.stack-track .draft { background: #b4532a; }
+.stack-track .stop { background: #9d1c1c; }
+.check-chart { display: grid; gap: 8px; }
+.check-top { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; margin-bottom: 4px; }
+.filters, .pager { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; align-items: center; }
+.filters button, .pager button {
   border: 1px solid var(--line);
   background: var(--soft);
   border-radius: 999px;
   padding: 6px 12px;
   cursor: pointer;
 }
-.filters button.on, .run { background: var(--accent); color: white; border-color: var(--accent); }
+.filters button.on { background: var(--accent); color: white; border-color: var(--accent); }
+.pager button { background: white; }
+.pager button:hover, .filters button:hover { border-color: var(--accent); }
 textarea {
   width: 100%;
   min-height: 120px;
@@ -64,12 +135,35 @@ textarea {
   resize: vertical;
   line-height: 1.45;
 }
-.marked { margin: 10px 0 0; line-height: 1.5; }
-mark { background: #f6d7c4; color: inherit; border-radius: 4px; padding: 0 2px; }
+.marked { margin: 10px 0 0; line-height: 1.7; }
+button.mark {
+  border: 0;
+  background: #f6d7c4;
+  color: inherit;
+  border-radius: 4px;
+  padding: 0 2px;
+  cursor: pointer;
+}
+button.mark:hover { background: #efc2a4; }
 .bars { display: grid; gap: 8px; }
-.bar { display: grid; grid-template-columns: 88px 1fr 20px; gap: 8px; align-items: center; }
+.bar, button.bar {
+  display: grid;
+  grid-template-columns: 88px 1fr 28px;
+  gap: 8px;
+  align-items: center;
+}
+button.bar {
+  border: 0;
+  background: transparent;
+  border-radius: 8px;
+  padding: 3px 4px;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+button.bar.lit, button.bar:hover { background: #fff4ec; }
 .track { height: 8px; background: #f0e6da; border-radius: 99px; overflow: hidden; }
-.track span { display: block; height: 100%; background: var(--accent); }
+.track span { display: block; height: 100%; background: var(--accent); transition: width 320ms ease; }
 .intent {
   display: inline-block;
   margin-top: 8px;
@@ -99,6 +193,9 @@ pre {
 ul { margin: 8px 0 0; padding-left: 18px; }
 .samples { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .samples button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   border: 1px solid var(--line);
   background: white;
   border-radius: 8px;
@@ -107,6 +204,12 @@ ul { margin: 8px 0 0; padding-left: 18px; }
 }
 .samples button.on { border-color: var(--accent); background: #fff4ec; }
 @media (max-width: 800px) {
-  .layout { grid-template-columns: 1fr; }
+  .layout, .charts { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  .top { flex-direction: column; align-items: start; }
+  .top span { text-align: left; }
   .top strong { font-size: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .track span, .stack-track span, .donut .slice { transition: none; }
 }
