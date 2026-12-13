@@ -1,0 +1,31 @@
+# Support Ops Agent
+
+A LangGraph workflow for a support ticket. It classifies the intent, retrieves a similar resolved ticket, fills a LangChain prompt with that resolution, and checks the draft before it would be sent.
+
+The draft does not call a hosted model. It can only repeat a resolution that is already in `data/tickets.json`. If two intents tie, or none match, the graph stops at a handoff and does not guess a fix.
+
+The tickets are synthetic practice cases.
+
+## Graph
+
+`classify` → `handoff` when the intent is unclear.
+
+`classify` → `retrieve` → `draft` → `check` otherwise.
+
+## Run
+
+```bash
+pip install -r requirements.txt
+python -m agent.run
+```
+
+That writes `public/traces.json`. The site reads that file.
+
+```bash
+npm install
+npm run dev
+```
+
+## Limits
+
+Keyword counts are not a trained model. A paraphrase with none of the listed words is handed off. The check only passes when the draft quotes the recorded resolution and cites the case id.

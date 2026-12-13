@@ -1,0 +1,14 @@
+{
+  "keywords": {
+    "access": ["password", "log in", "login", "locked", "mfa", "sign-in", "reset email", "unauthorized", "expired"],
+    "billing": ["invoice", "refund", "charged", "charge", "payment", "receipt", "past due", "billing"],
+    "outage": ["502", "timing out", "is down", "stays on pending", "blank page", "webhook", "returns 500", "no results"],
+    "how_to": ["how do i", "where do i", "second admin", "weekly email", "slack", "export my"]
+  },
+  "next_step": {
+    "access": "Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "billing": "Reply with the invoice number if the similar case does not match the charge.",
+    "outage": "Send the time and any request id if the similar case does not restore the service.",
+    "how_to": "Stop after the similar case's steps and tell the customer what they should see on screen."
+  }
+}
