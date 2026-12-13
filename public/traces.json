@@ -1,0 +1,836 @@
+[
+  {
+    "id": "A1",
+    "ticket": "I cannot log in. It says my password is wrong after the new MFA prompt.",
+    "expected_intent": "access",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "access",
+    "scores": {
+      "access": 3,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "A1",
+      "text": "I cannot log in. It says my password is wrong after the new MFA prompt.",
+      "resolution": "Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.",
+      "overlap": 15
+    },
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A1: Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "A2",
+    "ticket": "My account is locked after five failed sign-in attempts.",
+    "expected_intent": "access",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "access",
+    "scores": {
+      "access": 2,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "A2",
+      "text": "My account is locked after five failed sign-in attempts.",
+      "resolution": "Wait 15 minutes for the lock to clear, or ask an admin to unlock it. Do not create a second account.",
+      "overlap": 10
+    },
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A2: Wait 15 minutes for the lock to clear, or ask an admin to unlock it. Do not create a second account.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "A3",
+    "ticket": "The reset email never arrives when I ask for a new password.",
+    "expected_intent": "access",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "access",
+    "scores": {
+      "access": 2,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "A3",
+      "text": "The reset email never arrives when I ask for a new password.",
+      "resolution": "Check spam, confirm the email on the account, and request the reset once more. Links expire after 30 minutes.",
+      "overlap": 12
+    },
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A3: Check spam, confirm the email on the account, and request the reset once more. Links expire after 30 minutes.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "A4",
+    "ticket": "SSO works for email but the product login returns unauthorized.",
+    "expected_intent": "access",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "access",
+    "scores": {
+      "access": 2,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "A4",
+      "text": "SSO works for email but the product login returns unauthorized.",
+      "resolution": "Confirm the user is assigned to the app in the identity provider, then sign out and back in.",
+      "overlap": 10
+    },
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A4: Confirm the user is assigned to the app in the identity provider, then sign out and back in.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "A5",
+    "ticket": "I changed my phone and the MFA code goes to the old number.",
+    "expected_intent": "access",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "access",
+    "scores": {
+      "access": 1,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "A5",
+      "text": "I changed my phone and the MFA code goes to the old number.",
+      "resolution": "An admin must replace the MFA device. Have a photo ID ready for that check.",
+      "overlap": 12
+    },
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A5: An admin must replace the MFA device. Have a photo ID ready for that check.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "A6",
+    "ticket": "A new teammate cannot accept the invite. The link says it is expired.",
+    "expected_intent": "access",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "access",
+    "scores": {
+      "access": 1,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "A6",
+      "text": "A new teammate cannot accept the invite. The link says it is expired.",
+      "resolution": "Invites last 7 days. Send a new invite from the members page.",
+      "overlap": 12
+    },
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A6: Invites last 7 days. Send a new invite from the members page.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "B1",
+    "ticket": "You charged me twice for the March invoice.",
+    "expected_intent": "billing",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "billing",
+    "scores": {
+      "access": 0,
+      "billing": 2,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "B1",
+      "text": "You charged me twice for the March invoice.",
+      "resolution": "Compare the two invoice numbers. A confirmed duplicate is refunded to the same card within 5 business days.",
+      "overlap": 8
+    },
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B1: Compare the two invoice numbers. A confirmed duplicate is refunded to the same card within 5 business days.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "B2",
+    "ticket": "I need a receipt for last month's payment.",
+    "expected_intent": "billing",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "billing",
+    "scores": {
+      "access": 0,
+      "billing": 2,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "B2",
+      "text": "I need a receipt for last month's payment.",
+      "resolution": "Download the receipt from Billing, then Invoices. That PDF is the receipt.",
+      "overlap": 8
+    },
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B2: Download the receipt from Billing, then Invoices. That PDF is the receipt.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "B3",
+    "ticket": "Can I get a refund? I cancelled the same day I was billed.",
+    "expected_intent": "billing",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "billing",
+    "scores": {
+      "access": 0,
+      "billing": 1,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "B3",
+      "text": "Can I get a refund? I cancelled the same day I was billed.",
+      "resolution": "Same-day cancellation of a monthly plan is refunded. Annual plans follow the terms shown at checkout.",
+      "overlap": 11
+    },
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B3: Same-day cancellation of a monthly plan is refunded. Annual plans follow the terms shown at checkout.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "B4",
+    "ticket": "The invoice name is wrong. It should be the company legal name.",
+    "expected_intent": "billing",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "billing",
+    "scores": {
+      "access": 0,
+      "billing": 1,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "B4",
+      "text": "The invoice name is wrong. It should be the company legal name.",
+      "resolution": "Update the billing profile, then download a fresh invoice. Past PDFs do not change.",
+      "overlap": 10
+    },
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B4: Update the billing profile, then download a fresh invoice. Past PDFs do not change.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "B5",
+    "ticket": "My card failed and the workspace shows past due.",
+    "expected_intent": "billing",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "billing",
+    "scores": {
+      "access": 0,
+      "billing": 1,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "B5",
+      "text": "My card failed and the workspace shows past due.",
+      "resolution": "Add a working card under Billing. Access returns after the payment succeeds.",
+      "overlap": 9
+    },
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B5: Add a working card under Billing. Access returns after the payment succeeds.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "B6",
+    "ticket": "I was on the free plan and still see a charge on the invoice.",
+    "expected_intent": "billing",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "billing",
+    "scores": {
+      "access": 0,
+      "billing": 2,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "B6",
+      "text": "I was on the free plan and still see a charge on the invoice.",
+      "resolution": "Check whether a trial ended. The invoice line names the plan. Reply with the invoice number if that line is wrong.",
+      "overlap": 12
+    },
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B6: Check whether a trial ended. The invoice line names the plan. Reply with the invoice number if that line is wrong.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "O1",
+    "ticket": "The dashboard will not load. I get a 502.",
+    "expected_intent": "outage",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "outage",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 1,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "O1",
+      "text": "The dashboard will not load. I get a 502.",
+      "resolution": "If the status page is green, retry once and send the time plus the request id from the error page.",
+      "overlap": 9
+    },
+    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O1: If the status page is green, retry once and send the time plus the request id from the error page.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "O2",
+    "ticket": "API calls started timing out about 20 minutes ago.",
+    "expected_intent": "outage",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "outage",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 1,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "O2",
+      "text": "API calls started timing out about 20 minutes ago.",
+      "resolution": "If one path times out and others work, send that path. If every call times out, wait for the status page.",
+      "overlap": 9
+    },
+    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O2: If one path times out and others work, send that path. If every call times out, wait for the status page.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "O3",
+    "ticket": "The export stays on pending and never finishes.",
+    "expected_intent": "outage",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "outage",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 1,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "O3",
+      "text": "The export stays on pending and never finishes.",
+      "resolution": "Exports over 50,000 rows are queued. If it is still pending after 30 minutes, send the export id.",
+      "overlap": 8
+    },
+    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O3: Exports over 50,000 rows are queued. If it is still pending after 30 minutes, send the export id.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "O4",
+    "ticket": "Everyone in our office sees a blank page. A phone hotspot loads the app.",
+    "expected_intent": "outage",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "outage",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 1,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "O4",
+      "text": "Everyone in our office sees a blank page. A phone hotspot loads the app.",
+      "resolution": "A blank page for one office, with the hotspot working, means the office network is blocking the app.",
+      "overlap": 13
+    },
+    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O4: A blank page for one office, with the hotspot working, means the office network is blocking the app.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "O5",
+    "ticket": "Webhooks stopped. The last delivery shows our endpoint returns 500.",
+    "expected_intent": "outage",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "outage",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 1,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "O5",
+      "text": "Webhooks stopped. The last delivery shows our endpoint returns 500.",
+      "resolution": "A 500 on delivery means the receiving server failed. Fix that endpoint, then replay the delivery from the webhook log.",
+      "overlap": 10
+    },
+    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O5: A 500 on delivery means the receiving server failed. Fix that endpoint, then replay the delivery from the webhook log.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "O6",
+    "ticket": "Search returns no results even for customers I can open by id.",
+    "expected_intent": "outage",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "outage",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 1,
+      "how_to": 0
+    },
+    "handoff": false,
+    "similar": {
+      "id": "O6",
+      "text": "Search returns no results even for customers I can open by id.",
+      "resolution": "Search can lag 15 minutes after a create. If the record opens by id, wait and retry search.",
+      "overlap": 12
+    },
+    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O6: Search can lag 15 minutes after a create. If the record opens by id, wait and retry search.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "H1",
+    "ticket": "How do I invite a teammate as a viewer?",
+    "expected_intent": "how_to",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "how_to",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 1
+    },
+    "handoff": false,
+    "similar": {
+      "id": "H1",
+      "text": "How do I invite a teammate as a viewer?",
+      "resolution": "Open Members, Invite, enter the email, and choose Viewer. The link lasts 7 days.",
+      "overlap": 8
+    },
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H1: Open Members, Invite, enter the email, and choose Viewer. The link lasts 7 days.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "H2",
+    "ticket": "Where do I download last quarter's usage report?",
+    "expected_intent": "how_to",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "how_to",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 1
+    },
+    "handoff": false,
+    "similar": {
+      "id": "H2",
+      "text": "Where do I download last quarter's usage report?",
+      "resolution": "Open Reports, Usage, pick the quarter, and choose CSV.",
+      "overlap": 8
+    },
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H2: Open Reports, Usage, pick the quarter, and choose CSV.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "H3",
+    "ticket": "How do I add a second admin?",
+    "expected_intent": "how_to",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "how_to",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 2
+    },
+    "handoff": false,
+    "similar": {
+      "id": "H3",
+      "text": "How do I add a second admin?",
+      "resolution": "Open Members, pick the person, and change the role to Admin. You must already be an admin.",
+      "overlap": 7
+    },
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H3: Open Members, pick the person, and change the role to Admin. You must already be an admin.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "H4",
+    "ticket": "How do I turn off the weekly email?",
+    "expected_intent": "how_to",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "how_to",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 2
+    },
+    "handoff": false,
+    "similar": {
+      "id": "H4",
+      "text": "How do I turn off the weekly email?",
+      "resolution": "Open your profile, Notifications, and clear the weekly summary checkbox.",
+      "overlap": 8
+    },
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H4: Open your profile, Notifications, and clear the weekly summary checkbox.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "H5",
+    "ticket": "How do I connect the app to Slack?",
+    "expected_intent": "how_to",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "how_to",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 2
+    },
+    "handoff": false,
+    "similar": {
+      "id": "H5",
+      "text": "How do I connect the app to Slack?",
+      "resolution": "Open Integrations, Slack, and approve the workspace. Only an admin can connect it.",
+      "overlap": 8
+    },
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H5: Open Integrations, Slack, and approve the workspace. Only an admin can connect it.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "H6",
+    "ticket": "How do I export my contacts?",
+    "expected_intent": "how_to",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "how_to",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 2
+    },
+    "handoff": false,
+    "similar": {
+      "id": "H6",
+      "text": "How do I export my contacts?",
+      "resolution": "Open Contacts, Export, and choose CSV. The file includes name and email only.",
+      "overlap": 6
+    },
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H6: Open Contacts, Export, and choose CSV. The file includes name and email only.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "checks": {
+      "cites_the_similar_case": true,
+      "uses_the_recorded_resolution": true,
+      "includes_a_next_step": true,
+      "stays_under_600_characters": true
+    },
+    "passed": true
+  },
+  {
+    "id": "X1",
+    "ticket": "I was charged and the site is down.",
+    "expected_intent": "unclear",
+    "path": [
+      "classify",
+      "handoff"
+    ],
+    "intent": "unclear",
+    "scores": {
+      "access": 0,
+      "billing": 1,
+      "outage": 1,
+      "how_to": 0
+    },
+    "handoff": true,
+    "similar": null,
+    "draft": "This ticket matches more than one intent, or none. Escalate it with the original text. Do not guess a fix.",
+    "checks": {},
+    "passed": false
+  },
+  {
+    "id": "X2",
+    "ticket": "Hello, is anyone there?",
+    "expected_intent": "unclear",
+    "path": [
+      "classify",
+      "handoff"
+    ],
+    "intent": "unclear",
+    "scores": {
+      "access": 0,
+      "billing": 0,
+      "outage": 0,
+      "how_to": 0
+    },
+    "handoff": true,
+    "similar": null,
+    "draft": "This ticket matches more than one intent, or none. Escalate it with the original text. Do not guess a fix.",
+    "checks": {},
+    "passed": false
+  }
+]
