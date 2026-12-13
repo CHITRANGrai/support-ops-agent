@@ -11,6 +11,7 @@ type Trace = {
   handoff: boolean
   similar: Similar | null
   draft: string
+  model: string
   checks: Record<string, boolean>
   passed: boolean
 }
@@ -39,7 +40,7 @@ export default function App() {
       </header>
       <main>
         <p className="lead">
-          Each row is one run of the graph on a synthetic ticket. A tie, or no matching intent, stops at a handoff. The draft can only quote a resolution already stored with a past ticket.
+          Each row is one run of the graph. A tie, or no matching intent, stops at a handoff. Otherwise a hosted model writes the reply and must quote the retrieved case.
         </p>
         <label>
           Ticket
@@ -77,7 +78,7 @@ export default function App() {
               )}
             </section>
             <section>
-              <h2>Draft and check</h2>
+              <h2>Draft and check{current.model ? ` · ${current.model}` : ''}</h2>
               <pre>{current.draft}</pre>
               {current.handoff ? (
                 <p className="muted">Handoff. No check is run.</p>

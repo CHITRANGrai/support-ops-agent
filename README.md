@@ -4,7 +4,7 @@ Live: https://support-ops-agent-two.vercel.app
 
 A LangGraph workflow for a support ticket. It classifies the intent, retrieves a similar resolved ticket, fills a LangChain prompt with that resolution, and checks the draft before it would be sent.
 
-The draft does not call a hosted model. It can only repeat a resolution that is already in `data/tickets.json`. If two intents tie, or none match, the graph stops at a handoff and does not guess a fix.
+When the intent is clear, the draft node calls a hosted chat model at `https://text.pollinations.ai/openai/v1/chat/completions`. The prompt tells that model to quote the retrieved resolution and the case id. If two intents tie, or none match, the graph stops at a handoff and does not call the model.
 
 The tickets are synthetic practice cases.
 
