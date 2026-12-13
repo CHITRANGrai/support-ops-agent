@@ -18,12 +18,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "A1",
-      "text": "I cannot log in. It says my password is wrong after the new MFA prompt.",
-      "resolution": "Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.",
-      "overlap": 15
+      "id": "A6",
+      "text": "A new teammate cannot accept the invite. The link says it is expired.",
+      "resolution": "Invites last 7 days. Send a new invite from the members page.",
+      "overlap": 6
     },
-    "draft": "Thanks for writing in. This is a access request.\nA similar case is A1: Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A6: Invites last 7 days. Send a new invite from the members page.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -51,12 +52,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "A2",
-      "text": "My account is locked after five failed sign-in attempts.",
-      "resolution": "Wait 15 minutes for the lock to clear, or ask an admin to unlock it. Do not create a second account.",
-      "overlap": 10
+      "id": "A1",
+      "text": "I cannot log in. It says my password is wrong after the new MFA prompt.",
+      "resolution": "Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.",
+      "overlap": 4
     },
-    "draft": "Thanks for writing in. This is a access request.\nA similar case is A2: Wait 15 minutes for the lock to clear, or ask an admin to unlock it. Do not create a second account.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A1: Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -84,12 +86,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "A3",
-      "text": "The reset email never arrives when I ask for a new password.",
-      "resolution": "Check spam, confirm the email on the account, and request the reset once more. Links expire after 30 minutes.",
-      "overlap": 12
+      "id": "A1",
+      "text": "I cannot log in. It says my password is wrong after the new MFA prompt.",
+      "resolution": "Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.",
+      "overlap": 4
     },
-    "draft": "Thanks for writing in. This is a access request.\nA similar case is A3: Check spam, confirm the email on the account, and request the reset once more. Links expire after 30 minutes.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A1: Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -117,12 +120,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "A4",
-      "text": "SSO works for email but the product login returns unauthorized.",
-      "resolution": "Confirm the user is assigned to the app in the identity provider, then sign out and back in.",
-      "overlap": 10
+      "id": "A3",
+      "text": "The reset email never arrives when I ask for a new password.",
+      "resolution": "Check spam, confirm the email on the account, and request the reset once more. Links expire after 30 minutes.",
+      "overlap": 3
     },
-    "draft": "Thanks for writing in. This is a access request.\nA similar case is A4: Confirm the user is assigned to the app in the identity provider, then sign out and back in.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A3: Check spam, confirm the email on the account, and request the reset once more. Links expire after 30 minutes.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -150,12 +154,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "A5",
-      "text": "I changed my phone and the MFA code goes to the old number.",
-      "resolution": "An admin must replace the MFA device. Have a photo ID ready for that check.",
-      "overlap": 12
+      "id": "A1",
+      "text": "I cannot log in. It says my password is wrong after the new MFA prompt.",
+      "resolution": "Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.",
+      "overlap": 4
     },
-    "draft": "Thanks for writing in. This is a access request.\nA similar case is A5: An admin must replace the MFA device. Have a photo ID ready for that check.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A1: Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -183,12 +188,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "A6",
-      "text": "A new teammate cannot accept the invite. The link says it is expired.",
-      "resolution": "Invites last 7 days. Send a new invite from the members page.",
-      "overlap": 12
+      "id": "A1",
+      "text": "I cannot log in. It says my password is wrong after the new MFA prompt.",
+      "resolution": "Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.",
+      "overlap": 6
     },
-    "draft": "Thanks for writing in. This is a access request.\nA similar case is A6: Invites last 7 days. Send a new invite from the members page.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "draft": "Thanks for writing in. This is a access request.\nA similar case is A1: Reset the password from the sign-in page, then approve the MFA prompt on the phone already registered.\nNext step: Follow the similar case. If the lock is still there afterwards, escalate with the original message.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -216,12 +222,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "B1",
-      "text": "You charged me twice for the March invoice.",
-      "resolution": "Compare the two invoice numbers. A confirmed duplicate is refunded to the same card within 5 business days.",
-      "overlap": 8
+      "id": "B4",
+      "text": "The invoice name is wrong. It should be the company legal name.",
+      "resolution": "Update the billing profile, then download a fresh invoice. Past PDFs do not change.",
+      "overlap": 2
     },
-    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B1: Compare the two invoice numbers. A confirmed duplicate is refunded to the same card within 5 business days.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B4: Update the billing profile, then download a fresh invoice. Past PDFs do not change.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -249,12 +256,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "B2",
-      "text": "I need a receipt for last month's payment.",
-      "resolution": "Download the receipt from Billing, then Invoices. That PDF is the receipt.",
-      "overlap": 8
+      "id": "B3",
+      "text": "Can I get a refund? I cancelled the same day I was billed.",
+      "resolution": "Same-day cancellation of a monthly plan is refunded. Annual plans follow the terms shown at checkout.",
+      "overlap": 2
     },
-    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B2: Download the receipt from Billing, then Invoices. That PDF is the receipt.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B3: Same-day cancellation of a monthly plan is refunded. Annual plans follow the terms shown at checkout.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -282,12 +290,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "B3",
-      "text": "Can I get a refund? I cancelled the same day I was billed.",
-      "resolution": "Same-day cancellation of a monthly plan is refunded. Annual plans follow the terms shown at checkout.",
-      "overlap": 11
+      "id": "B6",
+      "text": "I was on the free plan and still see a charge on the invoice.",
+      "resolution": "Check whether a trial ended. The invoice line names the plan. Reply with the invoice number if that line is wrong.",
+      "overlap": 4
     },
-    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B3: Same-day cancellation of a monthly plan is refunded. Annual plans follow the terms shown at checkout.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B6: Check whether a trial ended. The invoice line names the plan. Reply with the invoice number if that line is wrong.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -315,12 +324,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "B4",
-      "text": "The invoice name is wrong. It should be the company legal name.",
-      "resolution": "Update the billing profile, then download a fresh invoice. Past PDFs do not change.",
-      "overlap": 10
+      "id": "B1",
+      "text": "You charged me twice for the March invoice.",
+      "resolution": "Compare the two invoice numbers. A confirmed duplicate is refunded to the same card within 5 business days.",
+      "overlap": 2
     },
-    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B4: Update the billing profile, then download a fresh invoice. Past PDFs do not change.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B1: Compare the two invoice numbers. A confirmed duplicate is refunded to the same card within 5 business days.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -348,12 +358,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "B5",
-      "text": "My card failed and the workspace shows past due.",
-      "resolution": "Add a working card under Billing. Access returns after the payment succeeds.",
-      "overlap": 9
+      "id": "B6",
+      "text": "I was on the free plan and still see a charge on the invoice.",
+      "resolution": "Check whether a trial ended. The invoice line names the plan. Reply with the invoice number if that line is wrong.",
+      "overlap": 2
     },
-    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B5: Add a working card under Billing. Access returns after the payment succeeds.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B6: Check whether a trial ended. The invoice line names the plan. Reply with the invoice number if that line is wrong.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -381,12 +392,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "B6",
-      "text": "I was on the free plan and still see a charge on the invoice.",
-      "resolution": "Check whether a trial ended. The invoice line names the plan. Reply with the invoice number if that line is wrong.",
-      "overlap": 12
+      "id": "B3",
+      "text": "Can I get a refund? I cancelled the same day I was billed.",
+      "resolution": "Same-day cancellation of a monthly plan is refunded. Annual plans follow the terms shown at checkout.",
+      "overlap": 4
     },
-    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B6: Check whether a trial ended. The invoice line names the plan. Reply with the invoice number if that line is wrong.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "draft": "Thanks for writing in. This is a billing request.\nA similar case is B3: Same-day cancellation of a monthly plan is refunded. Annual plans follow the terms shown at checkout.\nNext step: Reply with the invoice number if the similar case does not match the charge.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -414,12 +426,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "O1",
-      "text": "The dashboard will not load. I get a 502.",
-      "resolution": "If the status page is green, retry once and send the time plus the request id from the error page.",
-      "overlap": 9
+      "id": "O4",
+      "text": "Everyone in our office sees a blank page. A phone hotspot loads the app.",
+      "resolution": "A blank page for one office, with the hotspot working, means the office network is blocking the app.",
+      "overlap": 2
     },
-    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O1: If the status page is green, retry once and send the time plus the request id from the error page.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O4: A blank page for one office, with the hotspot working, means the office network is blocking the app.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -434,9 +447,7 @@
     "expected_intent": "outage",
     "path": [
       "classify",
-      "retrieve",
-      "draft",
-      "check"
+      "handoff"
     ],
     "intent": "outage",
     "scores": {
@@ -445,21 +456,12 @@
       "outage": 1,
       "how_to": 0
     },
-    "handoff": false,
-    "similar": {
-      "id": "O2",
-      "text": "API calls started timing out about 20 minutes ago.",
-      "resolution": "If one path times out and others work, send that path. If every call times out, wait for the status page.",
-      "overlap": 9
-    },
-    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O2: If one path times out and others work, send that path. If every call times out, wait for the status page.\nNext step: Send the time and any request id if the similar case does not restore the service.",
-    "checks": {
-      "cites_the_similar_case": true,
-      "uses_the_recorded_resolution": true,
-      "includes_a_next_step": true,
-      "stays_under_600_characters": true
-    },
-    "passed": true
+    "handoff": true,
+    "similar": null,
+    "draft": "This ticket matches more than one intent, or none. Escalate it with the original text. Do not guess a fix.",
+    "model": "",
+    "checks": {},
+    "passed": false
   },
   {
     "id": "O3",
@@ -480,12 +482,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "O3",
-      "text": "The export stays on pending and never finishes.",
-      "resolution": "Exports over 50,000 rows are queued. If it is still pending after 30 minutes, send the export id.",
-      "overlap": 8
+      "id": "O1",
+      "text": "The dashboard will not load. I get a 502.",
+      "resolution": "If the status page is green, retry once and send the time plus the request id from the error page.",
+      "overlap": 1
     },
-    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O3: Exports over 50,000 rows are queued. If it is still pending after 30 minutes, send the export id.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O1: If the status page is green, retry once and send the time plus the request id from the error page.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -513,12 +516,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "O4",
-      "text": "Everyone in our office sees a blank page. A phone hotspot loads the app.",
-      "resolution": "A blank page for one office, with the hotspot working, means the office network is blocking the app.",
-      "overlap": 13
+      "id": "O1",
+      "text": "The dashboard will not load. I get a 502.",
+      "resolution": "If the status page is green, retry once and send the time plus the request id from the error page.",
+      "overlap": 2
     },
-    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O4: A blank page for one office, with the hotspot working, means the office network is blocking the app.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O1: If the status page is green, retry once and send the time plus the request id from the error page.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -546,12 +550,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "O5",
-      "text": "Webhooks stopped. The last delivery shows our endpoint returns 500.",
-      "resolution": "A 500 on delivery means the receiving server failed. Fix that endpoint, then replay the delivery from the webhook log.",
-      "overlap": 10
+      "id": "O4",
+      "text": "Everyone in our office sees a blank page. A phone hotspot loads the app.",
+      "resolution": "A blank page for one office, with the hotspot working, means the office network is blocking the app.",
+      "overlap": 2
     },
-    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O5: A 500 on delivery means the receiving server failed. Fix that endpoint, then replay the delivery from the webhook log.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O4: A blank page for one office, with the hotspot working, means the office network is blocking the app.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -579,12 +584,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "O6",
-      "text": "Search returns no results even for customers I can open by id.",
-      "resolution": "Search can lag 15 minutes after a create. If the record opens by id, wait and retry search.",
-      "overlap": 12
+      "id": "O1",
+      "text": "The dashboard will not load. I get a 502.",
+      "resolution": "If the status page is green, retry once and send the time plus the request id from the error page.",
+      "overlap": 1
     },
-    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O6: Search can lag 15 minutes after a create. If the record opens by id, wait and retry search.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "draft": "Thanks for writing in. This is a outage request.\nA similar case is O1: If the status page is green, retry once and send the time plus the request id from the error page.\nNext step: Send the time and any request id if the similar case does not restore the service.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -612,12 +618,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "H1",
-      "text": "How do I invite a teammate as a viewer?",
-      "resolution": "Open Members, Invite, enter the email, and choose Viewer. The link lasts 7 days.",
-      "overlap": 8
+      "id": "H3",
+      "text": "How do I add a second admin?",
+      "resolution": "Open Members, pick the person, and change the role to Admin. You must already be an admin.",
+      "overlap": 4
     },
-    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H1: Open Members, Invite, enter the email, and choose Viewer. The link lasts 7 days.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H3: Open Members, pick the person, and change the role to Admin. You must already be an admin.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -645,12 +652,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "H2",
-      "text": "Where do I download last quarter's usage report?",
-      "resolution": "Open Reports, Usage, pick the quarter, and choose CSV.",
-      "overlap": 8
+      "id": "H1",
+      "text": "How do I invite a teammate as a viewer?",
+      "resolution": "Open Members, Invite, enter the email, and choose Viewer. The link lasts 7 days.",
+      "overlap": 2
     },
-    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H2: Open Reports, Usage, pick the quarter, and choose CSV.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H1: Open Members, Invite, enter the email, and choose Viewer. The link lasts 7 days.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -678,12 +686,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "H3",
-      "text": "How do I add a second admin?",
-      "resolution": "Open Members, pick the person, and change the role to Admin. You must already be an admin.",
-      "overlap": 7
+      "id": "H1",
+      "text": "How do I invite a teammate as a viewer?",
+      "resolution": "Open Members, Invite, enter the email, and choose Viewer. The link lasts 7 days.",
+      "overlap": 4
     },
-    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H3: Open Members, pick the person, and change the role to Admin. You must already be an admin.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H1: Open Members, Invite, enter the email, and choose Viewer. The link lasts 7 days.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -711,12 +720,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "H4",
-      "text": "How do I turn off the weekly email?",
-      "resolution": "Open your profile, Notifications, and clear the weekly summary checkbox.",
-      "overlap": 8
+      "id": "H5",
+      "text": "How do I connect the app to Slack?",
+      "resolution": "Open Integrations, Slack, and approve the workspace. Only an admin can connect it.",
+      "overlap": 4
     },
-    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H4: Open your profile, Notifications, and clear the weekly summary checkbox.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H5: Open Integrations, Slack, and approve the workspace. Only an admin can connect it.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -744,12 +754,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "H5",
-      "text": "How do I connect the app to Slack?",
-      "resolution": "Open Integrations, Slack, and approve the workspace. Only an admin can connect it.",
-      "overlap": 8
+      "id": "H4",
+      "text": "How do I turn off the weekly email?",
+      "resolution": "Open your profile, Notifications, and clear the weekly summary checkbox.",
+      "overlap": 4
     },
-    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H5: Open Integrations, Slack, and approve the workspace. Only an admin can connect it.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H4: Open your profile, Notifications, and clear the weekly summary checkbox.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -777,12 +788,13 @@
     },
     "handoff": false,
     "similar": {
-      "id": "H6",
-      "text": "How do I export my contacts?",
-      "resolution": "Open Contacts, Export, and choose CSV. The file includes name and email only.",
-      "overlap": 6
+      "id": "H1",
+      "text": "How do I invite a teammate as a viewer?",
+      "resolution": "Open Members, Invite, enter the email, and choose Viewer. The link lasts 7 days.",
+      "overlap": 3
     },
-    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H6: Open Contacts, Export, and choose CSV. The file includes name and email only.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "draft": "Thanks for writing in. This is a how to request.\nA similar case is H1: Open Members, Invite, enter the email, and choose Viewer. The link lasts 7 days.\nNext step: Stop after the similar case's steps and tell the customer what they should see on screen.",
+    "model": "gpt-6-luna-classic",
     "checks": {
       "cites_the_similar_case": true,
       "uses_the_recorded_resolution": true,
@@ -809,6 +821,7 @@
     "handoff": true,
     "similar": null,
     "draft": "This ticket matches more than one intent, or none. Escalate it with the original text. Do not guess a fix.",
+    "model": "",
     "checks": {},
     "passed": false
   },
@@ -830,6 +843,7 @@
     "handoff": true,
     "similar": null,
     "draft": "This ticket matches more than one intent, or none. Escalate it with the original text. Do not guess a fix.",
+    "model": "",
     "checks": {},
     "passed": false
   }
